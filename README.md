@@ -67,7 +67,14 @@ Claude akan membuat `blueprint.md`, menunggu konfirmasi Anda, baru menjalankan c
 
 Skill ini berdiri sendiri, tapi makin kuat jika dipadukan dengan:
 
-<!-- OTHER-REPOS -->
+### Repo saya yang bisa dipakai bersama
+
+- **[TestSpeechToText](https://github.com/IrsyadHakimFithSach/TestSpeechToText)** — speech-to-text (vibe code). Meng-clone website voice recording / transkripsi? Jadikan repo ini referensi fitur: masukkan path/URL-nya ke *context pack* blueprint agar Claude memakai pola kodenya.
+- **[Face_Blur_Detection](https://github.com/IrsyadHakimFithSach/Face_Blur_Detection)** — realtime face blur (OpenCV + YuNet). Untuk clone web app berbasis webcam yang butuh fitur privasi/blur wajah.
+- **[PeaceSign_Blur](https://github.com/IrsyadHakimFithSach/PeaceSign_Blur)** — deteksi gesture via OpenCV + MediaPipe. Tambahan interaksi gesture untuk web app kamera.
+- **[Saas_Project_Financial-Tracker](https://github.com/IrsyadHakimFithSach/Saas_Project_Financial-Tracker)** — SaaS financial tracker yang dibangun dengan Claude Code. Contoh hasil workflow ini untuk clone berbentuk dashboard/SaaS.
+
+### Plugin Claude Code
 
 - **[everything-claude-code (ECC)](https://github.com/affaan-m/everything-claude-code)** — `/ecc:plan-prd`, `/ecc:orch-build-mvp`, `/ecc:feature-dev` untuk fase plan & build
 - **superpowers** (plugin resmi Claude Code) — brainstorming, TDD, systematic debugging
